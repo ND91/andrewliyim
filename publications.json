@@ -1,4 +1,38 @@
 [
+	{
+    "id": "Zafeiropoulou2026b",
+    "year": 2026,
+    "featured": false,
+    "lead": false,
+    "senior": false,
+    "title": "Preoperative anastomotic response microbial subtypes (ARMS) are associated with anastomotic leakage after colorectal cancer surgery",
+    "authors": "Zafeiropoulou, K.; Zafeiropoulos, H.; Liu, K.; Zwezerijnen-Jiwa, F.H.; Petersen, A.E.; Smeets, B.J.J.; Davids, M.; van Leeuwen, P.; Bantavi, V.; van Helsdingen, C.P.M.; Admiraal-van den Berg, I.; Welting, O.; Verseijden, C.; Hakvoort, T.B.M.; van Hamersveld, P.H.P.; Wehner, S.; Konsten, J.L.M.; Stoot, J.; Rabenow, M.; Lesker, T.R.; Bouvy, N.D.; Strowig, T.; Luyer, M.D.P.; Li Yim, A.Y.F.; Kinross, J.; Derikx, J.P.M.; de Jonge, W.J.",
+    "journal": "Gut Microbes",
+    "publisher": "Taylor & Francis",
+    "volume": "18",
+    "number": "1",
+    "pages": "",
+    "month": "November",
+    "doi": "10.7554/eLife.111924.1",
+    "isbn": ""
+  },
+  {
+    "id": "Bootsma2026b",
+    "year": 2026,
+    "featured": false,
+    "lead": false,
+    "senior": false,
+    "title": "Single-cell characterization of tumor immune landscapes in colorectal cancer humanized mice",
+    "authors": "Bootsma, S.; Saris, J.; Li Yim, A.Y.F.; Lenos, K.J.; Vieira Braga, F.A.; Grootjans, J.; Vermeulen, L.",
+    "journal": "eLife",
+    "publisher": "eLife Sciences Publications, Ltd.",
+    "volume": "15",
+    "number": "",
+    "pages": "",
+    "month": "November",
+    "doi": "10.7554/eLife.111924.1",
+    "isbn": ""
+  },
   {
     "id": "Fung2026b",
     "year": 2026,
@@ -13,7 +47,7 @@
     "number": "",
     "pages": "",
     "month": "October",
-    "doi": "",
+    "doi": "10.64898/2026.10.07.26364964",
     "isbn": ""
   },
   {
@@ -51,7 +85,7 @@
     "isbn": ""
   },
   {
-    "id": "Bootsma2026",
+    "id": "Bootsma2026a",
     "year": 2026,
     "featured": false,
     "lead": false,
@@ -85,7 +119,7 @@
     "isbn": ""
   },
   {
-    "id": "Zafeiropoulou2026",
+    "id": "Zafeiropoulou2026a",
     "year": 2026,
     "featured": false,
     "lead": false,
